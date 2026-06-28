@@ -1,0 +1,77 @@
+[
+  {
+    "room": "Bedroom1",
+    "devices": [
+      {
+        "name": "fan_1",
+        "power": 0.075,
+        "type": "Device"
+      },
+      {
+        "name": "light_1",
+        "power": 0.065,
+        "type": "Device"
+      },
+      {
+        "name": "AC_1",
+        "power": 0.8,
+        "type": "Device"
+      }
+    ]
+  },
+  {
+    "room": "Hall room",
+    "devices": [
+      {
+        "name": "TV_1",
+        "power": 0.87,
+        "type": "SmartDevice"
+      },
+      {
+        "name": "light_1",
+        "power": 0.045,
+        "type": "Device"
+      },
+      {
+        "name": "light_2",
+        "power": 0.045,
+        "type": "Device"
+      },
+      {
+        "name": "fan_1",
+        "power": 0.075,
+        "type": "Device"
+      }
+    ]
+  },
+  {
+    "room": "Kitchen",
+    "devices": [
+      {
+        "name": "light_1",
+        "power": 0.05,
+        "type": "Device"
+      },
+      {
+        "name": "fan_1",
+        "power": 0.075,
+        "type": "Device"
+      }
+    ]
+  },
+  {
+    "room": "Bathroom",
+    "devices": [
+      {
+        "name": "light_1",
+        "power": 0.035,
+        "type": "Device"
+      },
+      {
+        "name": "geyser_1",
+        "power": 2.0,
+        "type": "SmartDevice"
+      }
+    ]
+  }
+]
